@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Çözüm Öğeleri/" />
+  <Project Path="WorkerService/YatirimBankasi.VadeServisi.csproj" Id="66efd8fd-eabd-48ca-9229-0eb099d5a1ce" />
+  <Project Path="YatirimBankasi.Desktop/YatirimBankasi.Desktop.csproj" />
+  <Project Path="YatirimBankasi.Domain/YatirimBankasi.Domain.csproj" />
+  <Project Path="YatirimBankasi.Infrastructure/YatirimBankasi.Infrastructure.csproj" Id="b6112568-b2e7-4ef6-84e9-c81af37fb888" />
+  <Project Path="YatirimBankasi/YatirimBankasi.csproj" />
+</Solution>

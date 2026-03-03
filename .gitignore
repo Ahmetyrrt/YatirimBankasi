@@ -1,0 +1,13 @@
+# Ignore user secrets and environment files
+appsettings*.json
+*.user
+*.vs
+bin/
+obj/
+
+# Ignore local secrets file (if used)
+secrets.json
+
+# Ignore Rider/IDE files
+.idea/
+*.suo
